@@ -100,6 +100,8 @@ fn main() {
 
 ## Usage
 
+A coroutine imports `io_process::ProcessAsk` with its bound: the method it calls on `Io` comes from `ProcessAsk`, and rustc finds it only with the trait in scope (E0599 otherwise).
+
 See documentation at [docs.rs](https://docs.rs/io-process/latest/io_process).
 
 ## Examples
